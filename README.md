@@ -41,6 +41,13 @@ File > Special Folders > Components Folder.
 - Draw all boundary curves clockwise when viewed from above. All current tests have been performed using this direction.
 - The staircase boundary must lie entirely inside the building boundary.
 
+## Examples
+
+Download the sample Grasshopper file from the [Examples](./Examples) folder.
+Open it in Grasshopper after installing Zonloom.
+
+If a Rhino (.3dm) file is included, open it before running the Grasshopper definition.
+
 ## Current Beta limitations
 
 - Windows are not generated on sloped surfaces.
