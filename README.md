@@ -62,6 +62,7 @@ Review the imported geometry and zoning in DesignBuilder before running an energ
 
 When available, compiled Beta packages will be published in the
 [Releases section](https://github.com/paymanjodeiry/Zonloom/releases).
+The compiled beta download is temporarily unavailable.
 
 ## Tutorials and updates
 
